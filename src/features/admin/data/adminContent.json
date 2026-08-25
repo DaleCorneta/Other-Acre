@@ -1,0 +1,71 @@
+{
+  "workspace": {
+    "eyebrow": "Studio operations / Live overview",
+    "heading": "Good morning, Maya.",
+    "description": "The current state of the Other Acre field—from newly published residences to conversations that need a human reply.",
+    "dateLabel": "Tuesday · August 25, 2026",
+    "profile": { "name": "Maya Serrano", "role": "Western regional lead", "initials": "MS" },
+    "navigation": [
+      { "label": "Overview", "href": "/admin" },
+      { "label": "Listings", "href": "/admin/listings", "count": 142 },
+      { "label": "Inquiries", "href": "/admin/inquiries", "count": 27 },
+      { "label": "Viewings", "href": "/admin/viewings", "count": 9 },
+      { "label": "Content", "href": "/admin/content" },
+      { "label": "Settings", "href": "/admin/settings" }
+    ]
+  },
+  "summary": [
+    { "label": "Live residences", "value": "142", "change": "+6 this month", "tone": "leaf" },
+    { "label": "Open inquiries", "value": "27", "change": "8 need replies", "tone": "coral" },
+    { "label": "Viewings this week", "value": "09", "change": "+3 from last week", "tone": "iris" },
+    { "label": "Draft listings", "value": "12", "change": "4 ready to review", "tone": "neutral" }
+  ],
+  "pulse": {
+    "heading": "Inquiry pulse",
+    "description": "Qualified conversations opened across the past seven days.",
+    "period": "Aug 19–25",
+    "total": "47",
+    "values": [
+      { "label": "Wed", "value": 36 }, { "label": "Thu", "value": 58 }, { "label": "Fri", "value": 46 },
+      { "label": "Sat", "value": 78 }, { "label": "Sun", "value": 64 }, { "label": "Mon", "value": 92 }, { "label": "Tue", "value": 70 }
+    ]
+  },
+  "listings": {
+    "heading": "Residences requiring attention",
+    "items": [
+      { "id": "arroyo-frame", "title": "The Arroyo Frame", "location": "Palm Springs, California", "price": "$2,640,000", "status": "Photography review", "views": "2.8K", "inquiries": 14, "imageUrl": "https://images.pexels.com/photos/8065818/pexels-photo-8065818.jpeg?auto=compress&cs=tinysrgb&w=900", "imageAlt": "Modern white villa against an arid hillside" },
+      { "id": "saltline-house", "title": "Saltline House", "location": "Seaside, Florida", "price": "$1,890,000", "status": "New inquiry", "views": "1.9K", "inquiries": 9, "imageUrl": "https://images.pexels.com/photos/31475687/pexels-photo-31475687.jpeg?auto=compress&cs=tinysrgb&w=900", "imageAlt": "White coastal home with palm tree" },
+      { "id": "cypress-corner", "title": "Cypress Corner", "location": "Los Angeles, California", "price": "$3,175,000", "status": "Price review", "views": "1.4K", "inquiries": 6, "imageUrl": "https://images.pexels.com/photos/7031607/pexels-photo-7031607.jpeg?auto=compress&cs=tinysrgb&w=900", "imageAlt": "Contemporary home surrounded by greenery" }
+    ]
+  },
+  "inquiries": {
+    "heading": "Conversations to continue",
+    "items": [
+      { "id": "inq-1048", "name": "Elena Park", "initials": "EP", "interest": "Private viewing", "property": "The Arroyo Frame", "received": "18 min ago", "status": "New" },
+      { "id": "inq-1047", "name": "Jon Bell", "initials": "JB", "interest": "Relocation brief", "property": "Portland shortlist", "received": "1 hr ago", "status": "Reply due" },
+      { "id": "inq-1043", "name": "Nia Foster", "initials": "NF", "interest": "Financing question", "property": "Saltline House", "received": "Yesterday", "status": "Advisor assigned" },
+      { "id": "inq-1039", "name": "Avery James", "initials": "AJ", "interest": "Seller consultation", "property": "Savannah, Georgia", "received": "Yesterday", "status": "Scheduled" }
+    ]
+  },
+  "viewings": {
+    "heading": "Today’s field schedule",
+    "date": "Tuesday / 25",
+    "items": [
+      { "time": "09:30", "property": "Cypress Corner", "client": "Kim + Rafael", "advisor": "Maya Serrano", "type": "First viewing" },
+      { "time": "13:00", "property": "The Arroyo Frame", "client": "Elena Park", "advisor": "Maya Serrano", "type": "Private viewing" },
+      { "time": "16:30", "property": "Mesa Courtyard", "client": "The Chens", "advisor": "Daniel Kim", "type": "Remote walk-through" }
+    ]
+  },
+  "regions": [
+    { "label": "West", "value": 88, "listings": 54 },
+    { "label": "Northeast", "value": 64, "listings": 38 },
+    { "label": "South", "value": 49, "listings": 31 },
+    { "label": "Mountain + NW", "value": 34, "listings": 19 }
+  ],
+  "activity": [
+    { "action": "Listing published", "detail": "Fern House entered the Quiet by Design collection.", "time": "09:14", "marker": "Publish" },
+    { "action": "Advisor assigned", "detail": "Amara Brooks joined inquiry #1042.", "time": "08:42", "marker": "People" },
+    { "action": "Viewing confirmed", "detail": "The Arroyo Frame · Today at 13:00.", "time": "08:11", "marker": "Visit" },
+    { "action": "Editorial update", "detail": "The five-block test was scheduled for Thursday.", "time": "Yesterday", "marker": "Journal" }
+  ]
+}

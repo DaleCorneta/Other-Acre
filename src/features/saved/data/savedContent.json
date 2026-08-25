@@ -1,0 +1,37 @@
+{
+  "hero": {
+    "eyebrow": "Your living shortlist",
+    "heading": "Saved for a second look.",
+    "description": "A quieter place to return to the homes that stayed with you. Review the essentials, open the full residence, or remove what no longer fits.",
+    "savedReferences": [
+      {
+        "propertyId": "saltline-house",
+        "savedLabel": "Saved 2 days ago",
+        "note": "For porch-first days near the water."
+      },
+      {
+        "propertyId": "cypress-corner",
+        "savedLabel": "Saved last week",
+        "note": "For garden dinners without leaving the city."
+      },
+      {
+        "propertyId": "fern-house",
+        "savedLabel": "Saved August 12",
+        "note": "For deep quiet and weekends outside."
+      }
+    ]
+  },
+  "closing": {
+    "eyebrow": "A clearer shortlist",
+    "heading": "Not sure which one earns the move?",
+    "description": "An Other Acre advisor can help compare the trade-offs behind your saved homes—from place and daily rhythm to ongoing costs.",
+    "primaryAction": {
+      "label": "Ask an advisor",
+      "href": "mailto:hello@otheracre.com?subject=Help%20with%20my%20saved%20homes"
+    },
+    "secondaryAction": {
+      "label": "Keep exploring",
+      "href": "/listings"
+    }
+  }
+}

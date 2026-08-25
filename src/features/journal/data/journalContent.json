@@ -1,0 +1,119 @@
+{
+  "hero": {
+    "eyebrow": "Other / Acre Journal",
+    "issue": "Field edition 01 · The long view",
+    "heading": "Read a home more clearly.",
+    "description": "Practical observations on design, place, cost, and the decisions that shape daily life long after closing day.",
+    "topics": ["Design", "Place", "Buying well", "Daily life"],
+    "articles": [
+      {
+        "id": "homes-that-age-well",
+        "category": "Design intelligence",
+        "title": "What makes a home age well? Start with the parts that never photograph perfectly.",
+        "excerpt": "A field guide to adaptable floor plans, honest materials, useful shade, and the quiet details that make a house easier to live in ten years from now.",
+        "readTime": "8 min read",
+        "date": "August 18, 2026",
+        "imageUrl": "https://images.pexels.com/photos/20050649/pexels-photo-20050649.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Modern residential building shaped by strong sunlight and geometric shadows",
+        "credit": "Photo by Kelsey A / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/residential-building-in-sunlight-and-shadow-20050649/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "reading-natural-light",
+        "category": "Viewing notes",
+        "title": "How to read natural light during a twenty-minute viewing.",
+        "excerpt": "Orientation, overhangs, neighboring walls, and reflective surfaces reveal what each room will feel like across a day.",
+        "readTime": "5 min read",
+        "date": "August 11, 2026",
+        "imageUrl": "https://images.pexels.com/photos/36687988/pexels-photo-36687988.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Textured architectural wall crossed by linear sunlight and shadow",
+        "credit": "Photo by Jan van der Wolf / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-architectural-detail-with-shadows-36687988/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "inspection-questions",
+        "category": "Buyer field guide",
+        "title": "Seven questions to ask before the inspection report arrives.",
+        "excerpt": "The most useful diligence begins before a defect list. Learn which details shape the questions worth asking.",
+        "readTime": "7 min read",
+        "date": "August 4, 2026",
+        "imageUrl": "https://images.pexels.com/photos/7937740/pexels-photo-7937740.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Architect leaving a modern building while carrying property plans",
+        "credit": "Photo by Pavel Danilyuk / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/man-walking-out-of-house-with-plans-on-paper-7937740/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "neighborhood-five-block-test",
+        "category": "Place intelligence",
+        "title": "The five-block test: a better way to walk a possible neighborhood.",
+        "excerpt": "A short loop at the right times can reveal noise, shade, errands, social life, and how the street changes after dark.",
+        "readTime": "6 min read",
+        "date": "July 28, 2026",
+        "imageUrl": "https://images.pexels.com/photos/36194048/pexels-photo-36194048.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Monochrome residential street with repeating rooflines and strong shadows",
+        "credit": "Photo by Peter Dyllong / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/black-and-white-residential-architecture-with-shadows-36194048/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ]
+  },
+  "closing": {
+    "eyebrow": "The field note",
+    "heading": "One considered idea for living better at home.",
+    "description": "A monthly letter on design, place, and buying well. Useful enough to save; infrequent enough to welcome.",
+    "inputLabel": "Email address",
+    "inputPlaceholder": "you@example.com",
+    "submitLabel": "Join the field note",
+    "privacyNote": "Monthly, never noisy. Unsubscribe whenever you like.",
+    "contact": {
+      "email": "hello@otheracre.com",
+      "phone": "+1 212 555 0148",
+      "phoneHref": "tel:+12125550148",
+      "officeHours": "Monday–Friday · 9:00–18:00 ET"
+    },
+    "linkGroups": [
+      {
+        "label": "Explore",
+        "links": [
+          { "label": "Residences", "href": "/listings" },
+          { "label": "Collections", "href": "/collections" },
+          { "label": "Places", "href": "/places" },
+          { "label": "Journal", "href": "/journal" }
+        ]
+      },
+      {
+        "label": "Work with us",
+        "links": [
+          { "label": "Buy a home", "href": "/services/buy" },
+          { "label": "Rent a home", "href": "/services/rent" },
+          { "label": "Sell a home", "href": "/services/sell" },
+          { "label": "Relocate", "href": "/services/relocate" }
+        ]
+      },
+      {
+        "label": "Other Acre",
+        "links": [
+          { "label": "Our approach", "href": "/about" },
+          { "label": "Advisors", "href": "/advisors" },
+          { "label": "Careers", "href": "/careers" },
+          { "label": "Contact", "href": "/contact" }
+        ]
+      }
+    ],
+    "social": [
+        { "label": "Instagram", "href": "https://www.instagram.com/" },
+        { "label": "Pinterest", "href": "https://www.pinterest.com/" },
+        { "label": "LinkedIn", "href": "https://www.linkedin.com/" }
+    ],
+    "legal": [
+      { "label": "Privacy", "href": "/privacy" },
+      { "label": "Terms", "href": "/terms" },
+      { "label": "Accessibility", "href": "/accessibility" },
+      { "label": "Fair housing", "href": "/fair-housing" }
+    ],
+    "copyright": "© 2026 Other Acre. A fictional real estate concept."
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "eyebrow": "Residence dossier",
+  "featuredDetails": {
+    "neighborhood": "Vista Las Palmas",
+    "beds": 3,
+    "baths": 3,
+    "squareFeet": "2,860",
+    "coordinates": "33.8303° N / 116.5453° W",
+    "pointOfView": "Desert modernism arranged around shade, mountain views, and a slower rhythm outdoors.",
+    "status": "Featured residence"
+  },
+  "supplementalGallery": [
+    {
+      "imageUrl": "https://images.pexels.com/photos/12715501/pexels-photo-12715501.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "imageAlt": "Minimal living room opening onto a wide landscape view",
+      "credit": "Photo by Keegan Checks / Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/interior-of-a-room-in-a-house-with-a-view-of-sea-12715501/",
+      "licenseUrl": "https://www.pexels.com/license/"
+    },
+    {
+      "imageUrl": "https://images.pexels.com/photos/34946182/pexels-photo-34946182.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "imageAlt": "Warm contemporary kitchen designed for gathering",
+      "credit": "Photo by Ron Lach / Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/modern-indoor-gathering-in-stylish-kitchen-34946182/",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  ],
+  "viewingAction": {
+    "label": "Request a private viewing",
+    "email": "hello@otheracre.com",
+    "note": "An advisor replies within one business day."
+  },
+  "profiles": [
+    {
+      "id": "saltline-house",
+      "heading": "A coastal home designed around the hours spent outside.",
+      "description": "Saltline House puts its broad porch and garden-facing rooms at the center of daily life. The plan is relaxed but deliberate, with resilient finishes and easy transitions from sandy feet to shared meals.",
+      "quote": "The Gulf is close enough to shape the day without asking the house to compete with it.",
+      "record": [
+        { "label": "Built", "value": "2019" },
+        { "label": "Type", "value": "Detached home" },
+        { "label": "Style", "value": "Coastal modern" },
+        { "label": "Lot", "value": "0.18 acres" }
+      ],
+      "highlights": [
+        { "title": "Porch-first living", "description": "Deep covered outdoor space extends the main living rooms toward the Gulf air." },
+        { "title": "Easy gathering", "description": "An open kitchen and generous dining zone keep everyday hosting uncomplicated." },
+        { "title": "Built for the coast", "description": "Durable exterior materials and practical arrival spaces support year-round use." }
+      ]
+    },
+    {
+      "id": "cypress-corner",
+      "heading": "Warm modernism with the garden in every room.",
+      "description": "Cypress Corner uses broad openings, warm timber, and a protected garden to soften a crisp modern plan. Social spaces flow outward while quieter rooms remain carefully separated.",
+      "quote": "The architecture feels most complete when the doors are open and the garden becomes another room.",
+      "record": [
+        { "label": "Built", "value": "2021" },
+        { "label": "Type", "value": "Detached home" },
+        { "label": "Style", "value": "Warm modern" },
+        { "label": "Lot", "value": "0.24 acres" }
+      ],
+      "highlights": [
+        { "title": "Garden connection", "description": "Full-height openings bring planting, shade, and evening air into the main rooms." },
+        { "title": "Creative flexibility", "description": "A separate studio adapts easily for focused work, guests, or making." },
+        { "title": "Walkable position", "description": "Daily errands, independent dining, and Griffith Park sit within easy reach." }
+      ]
+    },
+    {
+      "id": "fern-house",
+      "heading": "A quiet timber retreat that belongs to the forest.",
+      "description": "Fern House keeps its footprint measured and its relationship to the landscape generous. Deep eaves, framed views, and tactile materials create a home that feels restorative in every season.",
+      "quote": "The forest is not scenery here; it is part of the floor plan and the daily rhythm.",
+      "record": [
+        { "label": "Built", "value": "2018" },
+        { "label": "Type", "value": "Forest residence" },
+        { "label": "Style", "value": "Northwest modern" },
+        { "label": "Lot", "value": "1.6 acres" }
+      ],
+      "highlights": [
+        { "title": "Framed landscape", "description": "Windows are positioned for forest depth, changing light, and privacy rather than spectacle." },
+        { "title": "Material warmth", "description": "Timber, stone, and restrained detailing give the interiors a calm, durable character." },
+        { "title": "Trail access", "description": "Walking and cycling routes begin close to the property while town remains practical." }
+      ]
+    },
+    {
+      "id": "lantern-house",
+      "heading": "A shaded brick house composed for long evenings.",
+      "description": "The Lantern House balances substantial brickwork with a surprisingly open sequence of rooms. A sheltered courtyard moderates the Texas sun and gives gatherings a natural center.",
+      "quote": "The best room changes with the hour—from shaded courtyard to glowing kitchen to the quiet terrace after dark.",
+      "record": [
+        { "label": "Built", "value": "2020" },
+        { "label": "Type", "value": "Courtyard home" },
+        { "label": "Style", "value": "Contemporary brick" },
+        { "label": "Lot", "value": "0.31 acres" }
+      ],
+      "highlights": [
+        { "title": "Climate-aware shade", "description": "Deep openings and covered thresholds temper heat without darkening the interior." },
+        { "title": "Courtyard center", "description": "The protected outdoor room connects cooking, dining, and relaxed evening spaces." },
+        { "title": "Bouldin rhythm", "description": "A residential setting keeps central Austin’s food, music, and daily errands close." }
+      ]
+    },
+    {
+      "id": "mesa-courtyard",
+      "heading": "Desert life organized around a cooler center.",
+      "description": "Mesa Courtyard turns inward to shade while opening selectively toward the mountains. Stone, glass, and planted rooms make the scale feel grounded rather than imposing.",
+      "quote": "The courtyard gives the house a place to breathe before the desert opens out beyond it.",
+      "record": [
+        { "label": "Built", "value": "2022" },
+        { "label": "Type", "value": "Courtyard estate" },
+        { "label": "Style", "value": "Desert contemporary" },
+        { "label": "Lot", "value": "0.72 acres" }
+      ],
+      "highlights": [
+        { "title": "Sheltered courtyard", "description": "Planting, water, and shade create a calm center protected from afternoon heat." },
+        { "title": "Mountain outlook", "description": "Primary rooms frame long views without sacrificing privacy at ground level." },
+        { "title": "Measured scale", "description": "Large spaces are broken into comfortable zones for daily living and occasional gatherings." }
+      ]
+    },
+    {
+      "id": "northline-house",
+      "heading": "City access with enough garden and sky to exhale.",
+      "description": "The Northline House offers a practical counterpoint to dense city living. Clear sightlines, a useful garden, and flexible rooms make it adaptable without feeling anonymous.",
+      "quote": "Close to the city when you need it, quiet enough to forget it when you do not.",
+      "record": [
+        { "label": "Built", "value": "2017" },
+        { "label": "Type", "value": "Detached home" },
+        { "label": "Style", "value": "Contemporary" },
+        { "label": "Lot", "value": "0.22 acres" }
+      ],
+      "highlights": [
+        { "title": "Flexible rooms", "description": "A secondary living zone shifts easily between work, guests, play, and quiet retreat." },
+        { "title": "Garden outlook", "description": "The main floor stays visually connected to a private, manageable landscape." },
+        { "title": "Connected location", "description": "Rail and road access keep Chicago practical while the street remains residential." }
+      ]
+    },
+    {
+      "id": "arroyo-frame",
+      "heading": "A desert frame restored for contemporary life.",
+      "description": "The Arroyo Frame preserves the clarity of mid-century planning while improving shade, performance, and the relationship between indoors and out. Mountain light remains the defining material.",
+      "quote": "The restoration keeps the original idea legible while making the home easier to inhabit now.",
+      "record": [
+        { "label": "Built", "value": "1964 / 2024" },
+        { "label": "Type", "value": "Detached home" },
+        { "label": "Style", "value": "Desert modernist" },
+        { "label": "Lot", "value": "0.36 acres" }
+      ],
+      "highlights": [
+        { "title": "Sensitive restoration", "description": "Original proportions and sightlines remain central while systems and finishes are renewed." },
+        { "title": "Mountain light", "description": "Deep shade and broad glazing frame changing desert light throughout the day." },
+        { "title": "Outdoor rooms", "description": "Pool, terrace, and sheltered dining extend the usable plan beyond the glass." }
+      ]
+    }
+  ],
+  "placeProfiles": [
+    {
+      "id": "saltline-house",
+      "heading": "A small coastal town with the Gulf setting the pace.",
+      "description": "Seaside is compact enough for daily errands by foot or bicycle, with white-sand shoreline, neighborhood cafés, and protected landscape stretching beyond town.",
+      "mapLabel": "Gulf Quarter · Seaside",
+      "rhythm": [
+        { "time": "07:10", "detail": "Coffee and a quiet walk along the water" },
+        { "time": "12:30", "detail": "Lunch and errands around Central Square" },
+        { "time": "18:40", "detail": "Bicycles home before the Gulf sunset" }
+      ],
+      "nearby": [
+        { "name": "Seaside Beach", "travel": "6 min walk" },
+        { "name": "Central Square", "travel": "4 min bicycle" },
+        { "name": "Grayton Beach State Park", "travel": "12 min drive" }
+      ]
+    },
+    {
+      "id": "cypress-corner",
+      "heading": "A creative Los Angeles neighborhood with a village rhythm.",
+      "description": "Los Feliz combines independent daily life with unusually easy access to Griffith Park. Restaurants, cinemas, schools, and hillside trails create a neighborhood that stays useful across the week.",
+      "mapLabel": "Los Feliz · Los Angeles",
+      "rhythm": [
+        { "time": "06:50", "detail": "A trail loop before the city warms up" },
+        { "time": "13:15", "detail": "Lunch and errands along Vermont Avenue" },
+        { "time": "20:00", "detail": "Dinner, a film, or music close to home" }
+      ],
+      "nearby": [
+        { "name": "Griffith Park trails", "travel": "8 min drive" },
+        { "name": "Vermont Avenue", "travel": "6 min walk" },
+        { "name": "Greek Theatre", "travel": "10 min drive" }
+      ]
+    },
+    {
+      "id": "fern-house",
+      "heading": "Forest quiet with Bend still within practical reach.",
+      "description": "Tumalo Woods trades walkability for trail access, privacy, and a deeper relationship to the landscape. Groceries, schools, and central Bend remain close enough for an ordinary weekday.",
+      "mapLabel": "Tumalo Woods · Bend",
+      "rhythm": [
+        { "time": "06:30", "detail": "A trail run beneath the pines" },
+        { "time": "14:20", "detail": "Focused work with the forest outside" },
+        { "time": "19:10", "detail": "Dinner outside when the weather allows" }
+      ],
+      "nearby": [
+        { "name": "Deschutes River Trail", "travel": "5 min bicycle" },
+        { "name": "Tumalo State Park", "travel": "7 min drive" },
+        { "name": "Downtown Bend", "travel": "14 min drive" }
+      ]
+    },
+    {
+      "id": "lantern-house",
+      "heading": "A central Austin neighborhood that still feels residential.",
+      "description": "Bouldin Creek puts food, music, parks, and the lake close without giving up shaded streets and neighborhood scale. Many ordinary errands can happen without crossing the city.",
+      "mapLabel": "Bouldin Creek · Austin",
+      "rhythm": [
+        { "time": "07:20", "detail": "Coffee before a loop around Lady Bird Lake" },
+        { "time": "12:10", "detail": "Lunch on South First Street" },
+        { "time": "19:30", "detail": "A neighborhood dinner or music downtown" }
+      ],
+      "nearby": [
+        { "name": "South First Street", "travel": "6 min walk" },
+        { "name": "Lady Bird Lake", "travel": "8 min bicycle" },
+        { "name": "Downtown Austin", "travel": "7 min drive" }
+      ]
+    },
+    {
+      "id": "mesa-courtyard",
+      "heading": "Desert privacy positioned between mountain and city.",
+      "description": "Paradise Valley is spacious, quiet, and landscape-led. Daily life is car-oriented, but trailheads, resorts, schools, and Old Town Scottsdale remain within a short drive.",
+      "mapLabel": "Paradise Valley · Scottsdale",
+      "rhythm": [
+        { "time": "06:10", "detail": "A mountain walk before the heat arrives" },
+        { "time": "13:00", "detail": "Lunch or a quiet afternoon by the courtyard" },
+        { "time": "18:25", "detail": "Dinner outside as the desert cools" }
+      ],
+      "nearby": [
+        { "name": "Camelback Mountain", "travel": "9 min drive" },
+        { "name": "Old Town Scottsdale", "travel": "12 min drive" },
+        { "name": "Phoenix Sky Harbor", "travel": "18 min drive" }
+      ]
+    },
+    {
+      "id": "northline-house",
+      "heading": "A quieter city edge connected by rail and lakefront.",
+      "description": "The North Shore balances established residential streets with direct access to Chicago. Parks, schools, lakefront paths, and neighborhood centers make daily life feel complete closer to home.",
+      "mapLabel": "North Shore · Chicago",
+      "rhythm": [
+        { "time": "07:00", "detail": "A lakefront walk before the train" },
+        { "time": "15:30", "detail": "School pickup and errands nearby" },
+        { "time": "18:50", "detail": "Dinner in the garden or along the high street" }
+      ],
+      "nearby": [
+        { "name": "Metra station", "travel": "6 min walk" },
+        { "name": "Lake Michigan trail", "travel": "10 min bicycle" },
+        { "name": "Central Evanston", "travel": "12 min drive" }
+      ]
+    },
+    {
+      "id": "arroyo-frame",
+      "heading": "Mid-century Palm Springs at the foot of the mountains.",
+      "description": "Vista Las Palmas is defined by low-slung architecture, broad streets, and immediate mountain presence. Downtown dining and cultural life sit close while the neighborhood remains calm.",
+      "mapLabel": "Vista Las Palmas · Palm Springs",
+      "rhythm": [
+        { "time": "06:35", "detail": "A canyon walk before breakfast" },
+        { "time": "12:40", "detail": "A shaded lunch along Palm Canyon Drive" },
+        { "time": "18:15", "detail": "Poolside as the mountain light changes" }
+      ],
+      "nearby": [
+        { "name": "Palm Canyon Drive", "travel": "8 min bicycle" },
+        { "name": "North Lykken Trail", "travel": "6 min drive" },
+        { "name": "Palm Springs Airport", "travel": "12 min drive" }
+      ]
+    }
+  ],
+  "financingProfiles": [
+    {
+      "id": "saltline-house",
+      "estimatedMonthly": "$10,940",
+      "assumptions": [
+        { "label": "Down payment", "value": "$378,000 · 20%" },
+        { "label": "Estimated loan", "value": "$1,512,000" },
+        { "label": "Illustrative rate", "value": "6.50%" },
+        { "label": "Loan term", "value": "30 years" }
+      ],
+      "monthlyBreakdown": [
+        { "label": "Principal + interest", "value": "$8,490", "share": 78 },
+        { "label": "Property tax", "value": "$1,575", "share": 14 },
+        { "label": "Home insurance", "value": "$695", "share": 6 },
+        { "label": "HOA", "value": "$180", "share": 2 }
+      ]
+    },
+    {
+      "id": "cypress-corner",
+      "estimatedMonthly": "$18,760",
+      "assumptions": [
+        { "label": "Down payment", "value": "$635,000 · 20%" },
+        { "label": "Estimated loan", "value": "$2,540,000" },
+        { "label": "Illustrative rate", "value": "6.50%" },
+        { "label": "Loan term", "value": "30 years" }
+      ],
+      "monthlyBreakdown": [
+        { "label": "Principal + interest", "value": "$14,270", "share": 76 },
+        { "label": "Property tax", "value": "$3,175", "share": 17 },
+        { "label": "Home insurance", "value": "$1,315", "share": 7 },
+        { "label": "HOA", "value": "None", "share": 0 }
+      ]
+    },
+    {
+      "id": "fern-house",
+      "estimatedMonthly": "$8,310",
+      "assumptions": [
+        { "label": "Down payment", "value": "$285,000 · 20%" },
+        { "label": "Estimated loan", "value": "$1,140,000" },
+        { "label": "Illustrative rate", "value": "6.50%" },
+        { "label": "Loan term", "value": "30 years" }
+      ],
+      "monthlyBreakdown": [
+        { "label": "Principal + interest", "value": "$6,405", "share": 77 },
+        { "label": "Property tax", "value": "$1,069", "share": 13 },
+        { "label": "Home insurance", "value": "$741", "share": 9 },
+        { "label": "HOA", "value": "$95", "share": 1 }
+      ]
+    },
+    {
+      "id": "lantern-house",
+      "estimatedMonthly": "$16,620",
+      "assumptions": [
+        { "label": "Down payment", "value": "$570,000 · 20%" },
+        { "label": "Estimated loan", "value": "$2,280,000" },
+        { "label": "Illustrative rate", "value": "6.50%" },
+        { "label": "Loan term", "value": "30 years" }
+      ],
+      "monthlyBreakdown": [
+        { "label": "Principal + interest", "value": "$12,980", "share": 78 },
+        { "label": "Property tax", "value": "$2,470", "share": 15 },
+        { "label": "Home insurance", "value": "$1,170", "share": 7 },
+        { "label": "HOA", "value": "None", "share": 0 }
+      ]
+    },
+    {
+      "id": "mesa-courtyard",
+      "estimatedMonthly": "$19,080",
+      "assumptions": [
+        { "label": "Down payment", "value": "$640,000 · 20%" },
+        { "label": "Estimated loan", "value": "$2,560,000" },
+        { "label": "Illustrative rate", "value": "6.50%" },
+        { "label": "Loan term", "value": "30 years" }
+      ],
+      "monthlyBreakdown": [
+        { "label": "Principal + interest", "value": "$14,570", "share": 76 },
+        { "label": "Property tax", "value": "$2,180", "share": 12 },
+        { "label": "Home insurance", "value": "$1,670", "share": 9 },
+        { "label": "HOA", "value": "$660", "share": 3 }
+      ]
+    },
+    {
+      "id": "northline-house",
+      "estimatedMonthly": "$8,950",
+      "assumptions": [
+        { "label": "Down payment", "value": "$290,000 · 20%" },
+        { "label": "Estimated loan", "value": "$1,160,000" },
+        { "label": "Illustrative rate", "value": "6.50%" },
+        { "label": "Loan term", "value": "30 years" }
+      ],
+      "monthlyBreakdown": [
+        { "label": "Principal + interest", "value": "$6,550", "share": 73 },
+        { "label": "Property tax", "value": "$1,550", "share": 17 },
+        { "label": "Home insurance", "value": "$850", "share": 10 },
+        { "label": "HOA", "value": "None", "share": 0 }
+      ]
+    },
+    {
+      "id": "arroyo-frame",
+      "estimatedMonthly": "$15,510",
+      "assumptions": [
+        { "label": "Down payment", "value": "$528,000 · 20%" },
+        { "label": "Estimated loan", "value": "$2,112,000" },
+        { "label": "Illustrative rate", "value": "6.50%" },
+        { "label": "Loan term", "value": "30 years" }
+      ],
+      "monthlyBreakdown": [
+        { "label": "Principal + interest", "value": "$12,010", "share": 77 },
+        { "label": "Property tax", "value": "$2,200", "share": 14 },
+        { "label": "Home insurance", "value": "$1,050", "share": 7 },
+        { "label": "HOA", "value": "$250", "share": 2 }
+      ]
+    }
+  ],
+  "closing": {
+    "eyebrow": "Private viewing",
+    "description": "Tell us when you would like to visit and anything that would help make the viewing more useful. An advisor will confirm the details personally.",
+    "timings": ["This week", "Next week", "Within the month", "I am flexible"],
+    "responseNote": "No automated sales sequence. A person replies within one business day."
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "hero": {
+    "eyebrow": "The collection room / Edition 01",
+    "heading": "Homes, arranged by what they make possible.",
+    "description": "Five evolving edits of remarkable homes—connected by rhythm, atmosphere, and the kind of life they invite rather than by postcode alone.",
+    "edition": "August–October 2026 · United States",
+    "items": [
+      {
+        "id": "near-the-water",
+        "title": "Near the water",
+        "shortTitle": "Water",
+        "premise": "Homes where the horizon sets the pace: salt air, open views, early swims, and rooms that understand the pull of the shore.",
+        "count": 24,
+        "places": ["Maine", "Florida", "California", "The Carolinas"],
+        "qualities": ["Open horizons", "Coastal ritual", "Weathered materials"],
+        "imageUrl": "https://images.pexels.com/photos/12715501/pexels-photo-12715501.jpeg?auto=compress&cs=tinysrgb&w=2400",
+        "imageAlt": "Minimal living room opening onto a wide ocean view",
+        "credit": "Photo by Keegan Checks / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/interior-of-a-room-in-a-house-with-a-view-of-sea-12715501/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "made-for-gathering",
+        "title": "Made for gathering",
+        "shortTitle": "Gather",
+        "premise": "Generous kitchens, long tables, forgiving floor plans, and the kind of rooms that make one more guest feel entirely natural.",
+        "count": 31,
+        "places": ["Austin", "Chicago", "Savannah", "Los Angeles"],
+        "qualities": ["Social kitchens", "Flexible rooms", "Evening warmth"],
+        "imageUrl": "https://images.pexels.com/photos/34946182/pexels-photo-34946182.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Friends spending time together in a contemporary kitchen",
+        "credit": "Photo by murod lens / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-indoor-gathering-in-stylish-kitchen-34946182/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "quiet-by-design",
+        "title": "Quiet by design",
+        "shortTitle": "Quiet",
+        "premise": "Forest edges, restorative silence, and architecture that creates enough calm for thought, work, and a slower kind of attention.",
+        "count": 18,
+        "places": ["Oregon", "Idaho", "Vermont", "Colorado"],
+        "qualities": ["Deep quiet", "Natural shelter", "Focused interiors"],
+        "imageUrl": "https://images.pexels.com/photos/33091012/pexels-photo-33091012.jpeg?auto=compress&cs=tinysrgb&w=2400",
+        "imageAlt": "Aerial view of a modern cabin within a mountain forest",
+        "credit": "Photo by K / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-cabin-in-idaho-mountain-forest-aerial-view-33091012/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "desert-light",
+        "title": "Desert light",
+        "shortTitle": "Desert",
+        "premise": "Sculpted landscapes, shaded thresholds, and warm materials animated by sunlight that changes the character of every room.",
+        "count": 16,
+        "places": ["Palm Springs", "Scottsdale", "Santa Fe", "Marfa"],
+        "qualities": ["Shifting light", "Courtyard living", "Material warmth"],
+        "imageUrl": "https://images.pexels.com/photos/6342356/pexels-photo-6342356.jpeg?auto=compress&cs=tinysrgb&w=2400",
+        "imageAlt": "Contemporary white home in a rocky desert landscape",
+        "credit": "Photo by ROMAN ODINTSOV / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/exterior-of-a-modern-style-house-in-a-desert-6342356/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "city-rhythm",
+        "title": "City rhythm",
+        "shortTitle": "City",
+        "premise": "Culture downstairs, skyline upstairs, and a front door placed inside the energetic choreography of a genuinely walkable neighborhood.",
+        "count": 42,
+        "places": ["Brooklyn", "Chicago", "Boston", "Portland"],
+        "qualities": ["Walkable days", "Cultural density", "Urban outlook"],
+        "imageUrl": "https://images.pexels.com/photos/33195890/pexels-photo-33195890.jpeg?auto=compress&cs=tinysrgb&w=2400",
+        "imageAlt": "Contemporary city apartment building with geometric windows",
+        "credit": "Photo by mingche lee / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-apartment-building-with-large-windows-33195890/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ]
+  },
+  "intersections": {
+    "eyebrow": "The intersection index / 02",
+    "heading": "Because a good life rarely fits one label.",
+    "description": "Combine the pace you want with the quality you value most. The result is a smaller, stranger, and more useful collection shaped around both.",
+    "paces": [
+      { "id": "city", "label": "City pulse", "note": "Culture and errands close" },
+      { "id": "coast", "label": "Coastal calm", "note": "A horizon-led routine" },
+      { "id": "quiet", "label": "Deep quiet", "note": "Space for attention" }
+    ],
+    "priorities": [
+      { "id": "gather", "label": "Gather well", "note": "Room for other people" },
+      { "id": "design", "label": "Live with design", "note": "Architecture with intent" },
+      { "id": "nature", "label": "Stay near nature", "note": "Landscape in the daily view" }
+    ],
+    "matches": [
+      {
+        "paceId": "city",
+        "priorityId": "gather",
+        "title": "The open-door city",
+        "summary": "Urban homes with generous kitchens, flexible dining rooms, useful rooftops, and enough space for dinner to become an evening.",
+        "count": 14,
+        "places": ["Brooklyn", "Chicago", "Philadelphia"],
+        "imageUrl": "https://images.pexels.com/photos/34946182/pexels-photo-34946182.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Friends gathering inside a modern city kitchen",
+        "credit": "Photo by murod lens / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-indoor-gathering-in-stylish-kitchen-34946182/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "paceId": "city",
+        "priorityId": "design",
+        "title": "Architecture, downstairs",
+        "summary": "Apartments and townhomes where strong structure, uncommon materials, and inventive planning meet genuinely walkable streets.",
+        "count": 19,
+        "places": ["Los Angeles", "Chicago", "Boston"],
+        "imageUrl": "https://images.pexels.com/photos/33195890/pexels-photo-33195890.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Geometric windows across a contemporary urban apartment building",
+        "credit": "Photo by mingche lee / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-apartment-building-with-large-windows-33195890/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "paceId": "city",
+        "priorityId": "nature",
+        "title": "Green between the blocks",
+        "summary": "City homes oriented toward parks, mature trees, garden courtyards, and the small daily relief of visible green.",
+        "count": 11,
+        "places": ["Brooklyn", "Portland", "Washington, DC"],
+        "imageUrl": "https://images.pexels.com/photos/38103469/pexels-photo-38103469.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Historic Brooklyn brownstone framed by mature street trees",
+        "credit": "Photo by Yura Forrat / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/historic-brooklyn-brownstone-under-golden-light-38103469/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "paceId": "coast",
+        "priorityId": "gather",
+        "title": "The long-table coast",
+        "summary": "Porches, broad kitchens, sandy thresholds, and coastal houses designed to absorb family and friends without ceremony.",
+        "count": 13,
+        "places": ["Seaside", "Charleston", "Cape Cod"],
+        "imageUrl": "https://images.pexels.com/photos/31475687/pexels-photo-31475687.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "White coastal home with bicycles and a palm tree",
+        "credit": "Photo by Reese McKenna / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-coastal-house-with-bicycles-and-palm-tree-31475687/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "paceId": "coast",
+        "priorityId": "design",
+        "title": "A line toward the horizon",
+        "summary": "Coastal architecture where openings, overhangs, and restrained materials turn the changing water into the central room.",
+        "count": 9,
+        "places": ["Malibu", "Maine", "Monterey"],
+        "imageUrl": "https://images.pexels.com/photos/12715501/pexels-photo-12715501.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Minimal interior arranged around an uninterrupted ocean view",
+        "credit": "Photo by Keegan Checks / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/interior-of-a-room-in-a-house-with-a-view-of-sea-12715501/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "paceId": "coast",
+        "priorityId": "nature",
+        "title": "Where land meets weather",
+        "summary": "Homes close to dunes, marshes, rocky coves, and tidal landscapes—chosen for ecological presence as much as water views.",
+        "count": 8,
+        "places": ["Oregon Coast", "Lowcountry", "Midcoast Maine"],
+        "imageUrl": "https://images.pexels.com/photos/36194048/pexels-photo-36194048.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Residential rooflines set within a dramatic coastal atmosphere",
+        "credit": "Photo by Peter Dyllong / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/black-and-white-residential-architecture-with-shadows-36194048/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "paceId": "quiet",
+        "priorityId": "gather",
+        "title": "The generous retreat",
+        "summary": "Quiet houses with guest rooms, long tables, sheltered courtyards, and enough landscape to make a weekend together feel unhurried.",
+        "count": 10,
+        "places": ["Hudson Valley", "Bend", "Texas Hill Country"],
+        "imageUrl": "https://images.pexels.com/photos/4626268/pexels-photo-4626268.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Contemporary brick home glowing warmly at dusk",
+        "credit": "Photo by Littlehampton Bricks / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-house-facade-with-glowing-lights-at-dusk-4626268/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "paceId": "quiet",
+        "priorityId": "design",
+        "title": "Silence, carefully framed",
+        "summary": "Cabins and rural houses where disciplined plans, tactile materials, and deliberate views make calm feel architectural.",
+        "count": 15,
+        "places": ["Idaho", "Vermont", "New Mexico"],
+        "imageUrl": "https://images.pexels.com/photos/28546155/pexels-photo-28546155.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Modern timber cabin surrounded by quiet woodland",
+        "credit": "Photo by Ninety Seven Years / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-cabin-architecture-in-natural-setting-28546155/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "paceId": "quiet",
+        "priorityId": "nature",
+        "title": "At the forest’s edge",
+        "summary": "Remote and semi-rural homes where trails, trees, weather, and night sky are not amenities but the structure of the day.",
+        "count": 17,
+        "places": ["Idaho", "Oregon", "Colorado"],
+        "imageUrl": "https://images.pexels.com/photos/33091012/pexels-photo-33091012.jpeg?auto=compress&cs=tinysrgb&w=2400",
+        "imageAlt": "Aerial view of a modern cabin deep within mountain forest",
+        "credit": "Photo by K / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-cabin-in-idaho-mountain-forest-aerial-view-33091012/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ]
+  }
+}

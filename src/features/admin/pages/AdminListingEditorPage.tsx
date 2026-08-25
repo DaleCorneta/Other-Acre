@@ -1,0 +1,31 @@
+import { useParams } from "react-router-dom";
+
+import { useAdminContent } from "../hooks/useAdminContent";
+
+function AdminListingEditorPage() {
+  const content = useAdminContent();
+  const { propertyId } = useParams();
+  const property = content.inventory.find((item) => item.id === propertyId);
+  const isEditing = Boolean(property);
+
+  return (
+    <main className="admin-main admin-subpage">
+      <header className="admin-page-heading"><div><p><a href="/admin/listings">Listings</a> <span>/</span> {isEditing ? "Edit residence" : "New residence"}</p><h1>{isEditing ? `Edit ${property!.title}` : "Add a new listing"}</h1><span>{isEditing ? "Update the property record and control how it appears on the public website." : "Create a backend-ready property record using the same fields as the public listing data."}</span></div><div><a className="admin-button admin-button--secondary" href={isEditing ? `/listings/${property!.id}` : "/admin/listings"}>{isEditing ? "Preview ↗" : "Cancel"}</a></div></header>
+      <form className="admin-editor" action="/admin/listings" method="get">
+        <input type="hidden" name={isEditing ? "updated" : "created"} value="1" />
+        <div className="admin-editor__main">
+          <section className="admin-card admin-form-card"><header><h2>Property information</h2><p>The core details shown throughout the website.</p></header><div className="admin-form-grid"><label className="admin-field admin-field--wide"><span>Listing title</span><input name="title" defaultValue={property?.title} placeholder="e.g. Canyon Light House" required /></label><label className="admin-field"><span>City</span><input name="city" defaultValue={property?.city} placeholder="Austin" required /></label><label className="admin-field"><span>State</span><input name="state" defaultValue={property?.state} placeholder="Texas" required /></label><label className="admin-field"><span>Neighborhood</span><input name="neighborhood" defaultValue={property?.neighborhood} placeholder="Tarrytown" /></label><label className="admin-field"><span>Coordinates</span><input name="coordinates" defaultValue={property?.coordinates} placeholder="30.2672° N / 97.7431° W" /></label><label className="admin-field admin-field--wide"><span>Point of view</span><textarea name="pointOfView" rows={4} defaultValue={property?.pointOfView} placeholder="Describe what makes the residence distinct in daily life." required /></label></div></section>
+          <section className="admin-card admin-form-card"><header><h2>Pricing and specifications</h2><p>Structured values ready for a listings API.</p></header><div className="admin-form-grid"><label className="admin-field"><span>Display price</span><input name="price" defaultValue={property?.price} placeholder="$1,250,000" required /></label><label className="admin-field"><span>Numeric price</span><input type="number" name="priceValue" defaultValue={property?.priceValue} placeholder="1250000" required /></label><label className="admin-field"><span>Bedrooms</span><input type="number" name="beds" defaultValue={property?.beds} min="0" /></label><label className="admin-field"><span>Bathrooms</span><input type="number" name="baths" defaultValue={property?.baths} min="0" step="0.5" /></label><label className="admin-field"><span>Interior square feet</span><input name="squareFeet" defaultValue={property?.squareFeet} placeholder="2,400" /></label><label className="admin-field"><span>Listing status</span><select name="status" defaultValue={property?.status ?? "Draft"}><option>Draft</option><option>New listing</option><option>Featured</option><option>Under offer</option><option>Sold</option></select></label></div></section>
+          <section className="admin-card admin-form-card"><header><h2>Media</h2><p>Use hosted image URLs to keep the Vercel deployment lightweight.</p></header><div className="admin-media-editor">{property?.imageUrl && <img src={property.imageUrl} alt={property.imageAlt} referrerPolicy="no-referrer" />}<div><label className="admin-field"><span>Primary image URL</span><input type="url" name="imageUrl" defaultValue={property?.imageUrl} placeholder="https://images.pexels.com/..." required /></label><label className="admin-field"><span>Alternative text</span><input name="imageAlt" defaultValue={property?.imageAlt} placeholder="Describe the image clearly" required /></label><label className="admin-field"><span>Photo source URL</span><input type="url" name="sourceUrl" defaultValue={property?.sourceUrl} placeholder="https://www.pexels.com/photo/..." /></label></div></div></section>
+        </div>
+        <aside className="admin-editor__aside">
+          <section className="admin-card admin-publish-card"><header><h2>Publish</h2><span className="admin-status">{property?.status ?? "Draft"}</span></header><dl><div><dt>Visibility</dt><dd>Public website</dd></div><div><dt>Last saved</dt><dd>{isEditing ? "12 minutes ago" : "Not yet saved"}</dd></div><div><dt>Record ID</dt><dd>{property?.id ?? "Generated on save"}</dd></div></dl><button className="admin-button admin-button--secondary" type="submit" name="state" value="draft">Save draft</button><button className="admin-button admin-button--primary" type="submit" name="state" value="published">{isEditing ? "Update listing" : "Publish listing"}</button></section>
+          <section className="admin-card admin-form-card"><header><h2>Collections</h2><p>Choose where this home appears.</p></header><div className="admin-check-list">{content.collections.map((collection) => <label key={collection.id}><input type="checkbox" name="collections" value={collection.id} defaultChecked={property?.collection.includes(collection.id)} /><span><strong>{collection.title}</strong><small>{collection.count} residences</small></span></label>)}</div></section>
+          <section className="admin-card admin-form-card"><header><h2>Search metadata</h2></header><label className="admin-field"><span>URL slug</span><input name="slug" defaultValue={property?.id} placeholder="canyon-light-house" /></label><label className="admin-field"><span>SEO description</span><textarea name="seoDescription" rows={4} defaultValue={property?.pointOfView} /></label></section>
+        </aside>
+      </form>
+    </main>
+  );
+}
+
+export default AdminListingEditorPage;

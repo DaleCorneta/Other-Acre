@@ -1,0 +1,120 @@
+{
+  "hero": {
+    "eyebrow": "About Other / Acre",
+    "heading": "We begin with the life, not the listing.",
+    "description": "Other Acre is a fictional American real estate company built around a simple belief: choosing a home should begin with how you want your days to feel—not with a wall of properties competing for attention.",
+    "imageUrl": "https://images.pexels.com/photos/8962800/pexels-photo-8962800.jpeg?auto=compress&cs=tinysrgb&w=2200",
+    "imageAlt": "A couple and property advisor reviewing house plans together",
+    "credit": "Photo by Mikhail Nilov / Pexels",
+    "sourceUrl": "https://www.pexels.com/photo/a-couple-and-an-architect-looking-at-a-house-plan-8962800/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "principles": [
+      {
+        "id": "context",
+        "label": "Context first",
+        "statement": "We make the place, costs, and trade-offs as visible as the rooms."
+      },
+      {
+        "id": "fewer",
+        "label": "Fewer, better",
+        "statement": "A considered shortlist is more useful than an endless feed."
+      },
+      {
+        "id": "human",
+        "label": "Human judgment",
+        "statement": "Technology organizes the search; people help make sense of it."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How we work",
+    "heading": "From a living brief to a clear decision.",
+    "description": "Our process reduces noise at each step. The goal is not to show you everything—it is to help you understand the few options that genuinely fit.",
+    "closingNote": "The right decision should be clear enough to explain, and calm enough to live with.",
+    "stages": [
+      {
+        "id": "listen",
+        "verb": "Listen",
+        "title": "Write the living brief.",
+        "description": "We begin with the routines, relationships, constraints, and ambitions the next home needs to support.",
+        "outcome": "A shared definition of fit"
+      },
+      {
+        "id": "look",
+        "verb": "Look",
+        "title": "Read the market in context.",
+        "description": "We connect homes to neighborhoods, ongoing costs, daily travel, and the trade-offs hidden beyond the photographs.",
+        "outcome": "A considered shortlist"
+      },
+      {
+        "id": "decide",
+        "verb": "Decide",
+        "title": "Compare what matters.",
+        "description": "We organize the evidence, surface uncertainty, and keep the pace measured enough for a confident decision.",
+        "outcome": "A decision you can defend"
+      }
+    ]
+  },
+  "closing": {
+    "eyebrow": "Begin with a conversation",
+    "heading": "Tell us what the next home should make possible.",
+    "description": "Share the change you are planning, the parts of daily life you want to protect, and where the search currently feels unclear.",
+    "primaryAction": {
+      "label": "Start a conversation",
+      "href": "mailto:hello@otheracre.com?subject=My%20next%20home"
+    },
+    "secondaryAction": {
+      "label": "Browse residences",
+      "href": "/listings"
+    },
+    "newsletterHeading": "The monthly field note",
+    "newsletterDescription": "One useful way to see home differently.",
+    "contact": {
+      "email": "hello@otheracre.com",
+      "phone": "+1 212 555 0148",
+      "phoneHref": "tel:+12125550148",
+      "officeHours": "Monday–Friday · 9:00–18:00 ET"
+    },
+    "linkGroups": [
+      {
+        "label": "Explore",
+        "links": [
+          { "label": "Residences", "href": "/listings" },
+          { "label": "Collections", "href": "/collections" },
+          { "label": "Places", "href": "/places" },
+          { "label": "Journal", "href": "/journal" }
+        ]
+      },
+      {
+        "label": "Work with us",
+        "links": [
+          { "label": "Buy a home", "href": "/services/buy" },
+          { "label": "Rent a home", "href": "/services/rent" },
+          { "label": "Sell a home", "href": "/services/sell" },
+          { "label": "Relocate", "href": "/services/relocate" }
+        ]
+      },
+      {
+        "label": "Other Acre",
+        "links": [
+          { "label": "Our approach", "href": "/about" },
+          { "label": "Advisors", "href": "/advisors" },
+          { "label": "Careers", "href": "/careers" },
+          { "label": "Contact", "href": "/contact" }
+        ]
+      }
+    ],
+    "social": [
+        { "label": "Instagram", "href": "https://www.instagram.com/" },
+        { "label": "Pinterest", "href": "https://www.pinterest.com/" },
+        { "label": "LinkedIn", "href": "https://www.linkedin.com/" }
+    ],
+    "legal": [
+      { "label": "Privacy", "href": "/privacy" },
+      { "label": "Terms", "href": "/terms" },
+      { "label": "Accessibility", "href": "/accessibility" },
+      { "label": "Fair housing", "href": "/fair-housing" }
+    ],
+    "copyright": "© 2026 Other Acre. A fictional real estate concept."
+  }
+}

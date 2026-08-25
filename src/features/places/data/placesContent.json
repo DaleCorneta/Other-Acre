@@ -1,0 +1,137 @@
+{
+  "hero": {
+    "eyebrow": "Places across America",
+    "heading": "Know the place before the address.",
+    "description": "A clear introduction to neighborhoods with distinct character, useful daily rhythms, and homes worth exploring.",
+    "regions": [
+      { "id": "all", "label": "All places" },
+      { "id": "northeast", "label": "Northeast" },
+      { "id": "south", "label": "South" },
+      { "id": "northwest", "label": "Northwest" }
+    ],
+    "items": [
+      {
+        "id": "fort-greene",
+        "region": "northeast",
+        "city": "Brooklyn",
+        "state": "New York",
+        "neighborhood": "Fort Greene",
+        "character": "Brownstone calm with culture around every corner.",
+        "homes": 18,
+        "entryPrice": "$1.2M",
+        "imageUrl": "https://images.pexels.com/photos/38103469/pexels-photo-38103469.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Historic Brooklyn brownstone in warm afternoon light",
+        "credit": "Photo by Yura Forrat / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/historic-brooklyn-brownstone-under-golden-light-38103469/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "alberta-arts",
+        "region": "northwest",
+        "city": "Portland",
+        "state": "Oregon",
+        "neighborhood": "Alberta Arts",
+        "character": "Creative, colorful, and comfortably unpolished.",
+        "homes": 12,
+        "entryPrice": "$685K",
+        "imageUrl": "https://images.pexels.com/photos/17205886/pexels-photo-17205886.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Colorful homes along a bicycle-friendly Portland street",
+        "credit": "Photo by Brett Sayles / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/multi-colored-suburb-family-houses-17205886/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "historic-district",
+        "region": "south",
+        "city": "Savannah",
+        "state": "Georgia",
+        "neighborhood": "Historic District",
+        "character": "Leafy squares, layered history, and an unhurried rhythm.",
+        "homes": 9,
+        "entryPrice": "$790K",
+        "imageUrl": "https://images.pexels.com/photos/32643075/pexels-photo-32643075.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Tree-covered intersection in Savannah's historic district",
+        "credit": "Photo by Cole Kitchen / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/savannah-intersection-of-bull-and-st-julian-streets-32643075/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "cannonborough",
+        "region": "south",
+        "city": "Charleston",
+        "state": "South Carolina",
+        "neighborhood": "Cannonborough",
+        "character": "Porch life, independent kitchens, and sea air nearby.",
+        "homes": 14,
+        "entryPrice": "$925K",
+        "imageUrl": "https://images.pexels.com/photos/32643077/pexels-photo-32643077.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Charming blue Charleston home on a sunny street corner",
+        "credit": "Photo by Cole Kitchen / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/charming-blue-house-on-sunny-street-corner-32643077/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ]
+  },
+  "closing": {
+    "eyebrow": "A more local search",
+    "heading": "Let the place narrow the search.",
+    "description": "Tell us how you want your days to feel. An Other Acre advisor can suggest neighborhoods—and homes—that fit the life around the move.",
+    "primaryAction": {
+      "label": "Ask a local advisor",
+      "href": "mailto:hello@otheracre.com?subject=Help%20me%20find%20the%20right%20place"
+    },
+    "secondaryAction": {
+      "label": "Browse all homes",
+      "href": "/listings"
+    },
+    "contact": {
+      "email": "hello@otheracre.com",
+      "phone": "+1 212 555 0148",
+      "phoneHref": "tel:+12125550148",
+      "officeHours": "Monday–Friday · 9:00–18:00 ET"
+    },
+    "newsletterHeading": "The monthly field note",
+    "newsletterDescription": "One useful way to see home differently.",
+    "linkGroups": [
+      {
+        "label": "Explore",
+        "links": [
+          { "label": "Residences", "href": "/listings" },
+          { "label": "Collections", "href": "/collections" },
+          { "label": "Places", "href": "/places" },
+          { "label": "Journal", "href": "/journal" }
+        ]
+      },
+      {
+        "label": "Work with us",
+        "links": [
+          { "label": "Buy a home", "href": "/services/buy" },
+          { "label": "Rent a home", "href": "/services/rent" },
+          { "label": "Sell a home", "href": "/services/sell" },
+          { "label": "Relocate", "href": "/services/relocate" }
+        ]
+      },
+      {
+        "label": "Other Acre",
+        "links": [
+          { "label": "Our approach", "href": "/about" },
+          { "label": "Advisors", "href": "/advisors" },
+          { "label": "Careers", "href": "/careers" },
+          { "label": "Contact", "href": "/contact" }
+        ]
+      }
+    ],
+    "social": [
+        { "label": "Instagram", "href": "https://www.instagram.com/" },
+        { "label": "Pinterest", "href": "https://www.pinterest.com/" },
+        { "label": "LinkedIn", "href": "https://www.linkedin.com/" }
+    ],
+    "legal": [
+      { "label": "Privacy", "href": "/privacy" },
+      { "label": "Terms", "href": "/terms" },
+      { "label": "Accessibility", "href": "/accessibility" },
+      { "label": "Fair housing", "href": "/fair-housing" }
+    ],
+    "copyright": "© 2026 Other Acre. A fictional real estate concept."
+  }
+}

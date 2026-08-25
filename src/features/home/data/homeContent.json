@@ -1,0 +1,646 @@
+{
+  "hero": {
+    "eyebrow": "Homes chosen around real life",
+    "heading": "Live somewhere unmistakable.",
+    "description": "A more personal way to discover remarkable homes across America—guided by how and where you want to live.",
+    "searchPlaceholder": "City, neighborhood, or address",
+    "aside": "New perspective, every week",
+    "moods": ["City energy", "Coastal calm", "Space to breathe"],
+    "metrics": [
+      { "value": "142", "label": "Curated homes" },
+      { "value": "18", "label": "Places across the US" },
+      { "value": "Weekly", "label": "New perspectives" }
+    ],
+    "images": [
+      {
+        "id": "lantern-house",
+        "url": "https://images.pexels.com/photos/4626268/pexels-photo-4626268.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "alt": "Contemporary brick home glowing warmly against a blue evening sky",
+        "credit": "Photo by Littlehampton Bricks / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-house-facade-with-glowing-lights-at-dusk-4626268/",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "label": "Now showing / 01",
+        "title": "The Lantern House",
+        "location": "Austin, Texas",
+        "price": "$2,850,000",
+        "coordinates": "30.2672° N / 97.7431° W"
+      },
+      {
+        "id": "mesa-courtyard",
+        "url": "https://images.pexels.com/photos/8134821/pexels-photo-8134821.jpeg?auto=compress&cs=tinysrgb&w=2400",
+        "alt": "Contemporary two-story home with a landscaped garden and broad paved approach",
+        "credit": "Photo by Max Vakhtbovych / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-house-exterior-design-8134821/",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "label": "Now showing / 02",
+        "title": "Mesa Courtyard",
+        "location": "Scottsdale, Arizona",
+        "price": "$3,200,000",
+        "coordinates": "33.4942° N / 111.9261° W"
+      },
+      {
+        "id": "northline-house",
+        "url": "https://images.pexels.com/photos/4933643/pexels-photo-4933643.jpeg?auto=compress&cs=tinysrgb&w=2400",
+        "alt": "Modern landscaped home illuminated beneath a dramatic twilight sky",
+        "credit": "Photo by Deepak DK / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/white-and-brown-concrete-house-4933643/",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "label": "Now showing / 03",
+        "title": "The Northline House",
+        "location": "Chicago, Illinois",
+        "price": "$1,450,000",
+        "coordinates": "41.8781° N / 87.6298° W"
+      }
+    ]
+  },
+  "feelings": {
+    "eyebrow": "Find by feeling / 02",
+    "heading": "Start with the life, not the listing.",
+    "description": "The right home is more than a checklist. Choose a perspective and explore places shaped around the way you want your days to unfold.",
+    "items": [
+      {
+        "id": "near-the-water",
+        "title": "Near the water",
+        "summary": "Open horizons, salt air, and rooms designed around the view.",
+        "count": 24,
+        "imageUrl": "https://images.pexels.com/photos/12715501/pexels-photo-12715501.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Minimal living room opening onto a wide ocean view",
+        "credit": "Photo by Keegan Checks / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/interior-of-a-room-in-a-house-with-a-view-of-sea-12715501/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "made-for-gathering",
+        "title": "Made for gathering",
+        "summary": "Generous kitchens, easy conversation, and space for everyone to stay awhile.",
+        "count": 31,
+        "imageUrl": "https://images.pexels.com/photos/34946182/pexels-photo-34946182.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Friends sharing time together in a warm contemporary kitchen",
+        "credit": "Photo by murod lens / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-indoor-gathering-in-stylish-kitchen-34946182/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "quiet-by-design",
+        "title": "Quiet by design",
+        "summary": "Forest edges, restorative silence, and architecture that leaves room to think.",
+        "count": 18,
+        "imageUrl": "https://images.pexels.com/photos/33091012/pexels-photo-33091012.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Aerial view of a modern cabin set within an Idaho forest",
+        "credit": "Photo by K / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-cabin-in-idaho-mountain-forest-aerial-view-33091012/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "desert-light",
+        "title": "Desert light",
+        "summary": "Sculpted landscapes, warm materials, and sunlight that changes every room.",
+        "count": 16,
+        "imageUrl": "https://images.pexels.com/photos/6342356/pexels-photo-6342356.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Contemporary white home in a sunlit rocky desert landscape",
+        "credit": "Photo by ROMAN ODINTSOV / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/exterior-of-a-modern-style-house-in-a-desert-6342356/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "city-rhythm",
+        "title": "City rhythm",
+        "summary": "Culture downstairs, skyline upstairs, and everything within reach.",
+        "count": 42,
+        "imageUrl": "https://images.pexels.com/photos/33195890/pexels-photo-33195890.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Contemporary urban apartment building with large geometric windows",
+        "credit": "Photo by mingche lee / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-apartment-building-with-large-windows-33195890/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ]
+  },
+  "listings": {
+    "eyebrow": "Selected residences / 03",
+    "heading": "Homes with a point of view.",
+    "description": "A small, considered edit of remarkable homes—chosen for how they frame a landscape, shape a routine, or make an ordinary afternoon feel entirely new.",
+    "total": 142,
+    "items": [
+      {
+        "id": "arroyo-frame",
+        "title": "The Arroyo Frame",
+        "location": "Palm Springs, California",
+        "neighborhood": "Mesa Vista",
+        "price": "$2,640,000",
+        "beds": 3,
+        "baths": 3,
+        "squareFeet": "2,860",
+        "status": "New this week",
+        "coordinates": "33.8303° N / 116.5453° W",
+        "imageUrl": "https://images.pexels.com/photos/8065818/pexels-photo-8065818.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Modern white villa against an arid Palm Springs hillside",
+        "credit": "Photo by Katterinaaa / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-white-villa-by-arid-hill-8065818/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "saltline-house",
+        "title": "Saltline House",
+        "location": "Seaside, Florida",
+        "neighborhood": "Gulf Quarter",
+        "price": "$1,890,000",
+        "beds": 4,
+        "baths": 3,
+        "squareFeet": "2,410",
+        "status": "Coastal edit",
+        "coordinates": "30.3210° N / 86.1416° W",
+        "imageUrl": "https://images.pexels.com/photos/31475687/pexels-photo-31475687.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "White coastal home with bicycles and a palm tree",
+        "credit": "Photo by Reese McKenna / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-coastal-house-with-bicycles-and-palm-tree-31475687/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "cypress-corner",
+        "title": "Cypress Corner",
+        "location": "Los Angeles, California",
+        "neighborhood": "Los Feliz",
+        "price": "$3,175,000",
+        "beds": 4,
+        "baths": 4,
+        "squareFeet": "3,090",
+        "status": "Just listed",
+        "coordinates": "34.1184° N / 118.3004° W",
+        "imageUrl": "https://images.pexels.com/photos/34242094/pexels-photo-34242094.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Modern Los Angeles home in warm evening light",
+        "credit": "Photo by Mikhail Tiukanov / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-suburban-house-at-sunset-34242094/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "fern-house",
+        "title": "Fern House",
+        "location": "Bend, Oregon",
+        "neighborhood": "Tumalo Woods",
+        "price": "$1,425,000",
+        "beds": 3,
+        "baths": 2,
+        "squareFeet": "2,180",
+        "status": "Quiet find",
+        "coordinates": "44.0582° N / 121.3153° W",
+        "imageUrl": "https://images.pexels.com/photos/28546155/pexels-photo-28546155.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Contemporary wooden cabin surrounded by lush trees",
+        "credit": "Photo by Ninety Seven Years / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-cabin-architecture-in-natural-setting-28546155/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ]
+  },
+  "places": {
+    "eyebrow": "The place decoder / 04",
+    "heading": "Know the life around the address.",
+    "description": "We read neighborhoods the way we read homes: through their rituals, pace, edges, and small daily pleasures. Choose a place to see what living there might actually feel like.",
+    "items": [
+      {
+        "id": "fort-greene",
+        "city": "Brooklyn",
+        "state": "New York",
+        "neighborhood": "Fort Greene",
+        "character": "Brownstone calm with culture around every corner.",
+        "homes": 18,
+        "entryPrice": "$1.2M",
+        "signals": [
+          { "label": "Walk", "value": 94 },
+          { "label": "Green", "value": 78 },
+          { "label": "Culture", "value": 96 }
+        ],
+        "day": [
+          { "time": "08:10", "detail": "Coffee beneath the park trees" },
+          { "time": "14:30", "detail": "A gallery detour on Fulton" },
+          { "time": "20:15", "detail": "Dinner, then a short walk home" }
+        ],
+        "imageUrl": "https://images.pexels.com/photos/38103469/pexels-photo-38103469.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Historic Brooklyn brownstone glowing in warm afternoon light",
+        "credit": "Photo by Yura Forrat / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/historic-brooklyn-brownstone-under-golden-light-38103469/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "alberta-arts",
+        "city": "Portland",
+        "state": "Oregon",
+        "neighborhood": "Alberta Arts",
+        "character": "Creative, colorful, and comfortably unpolished.",
+        "homes": 12,
+        "entryPrice": "$685K",
+        "signals": [
+          { "label": "Walk", "value": 84 },
+          { "label": "Green", "value": 90 },
+          { "label": "Culture", "value": 88 }
+        ],
+        "day": [
+          { "time": "07:45", "detail": "Bike lanes and a slow breakfast" },
+          { "time": "16:20", "detail": "Studio doors open along Alberta" },
+          { "time": "21:00", "detail": "Natural wine at the corner bar" }
+        ],
+        "imageUrl": "https://images.pexels.com/photos/17205886/pexels-photo-17205886.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Colorful family homes along a bicycle-friendly Portland street",
+        "credit": "Photo by Brett Sayles / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/multi-colored-suburb-family-houses-17205886/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "historic-district",
+        "city": "Savannah",
+        "state": "Georgia",
+        "neighborhood": "Historic District",
+        "character": "Leafy squares, layered history, and an unhurried rhythm.",
+        "homes": 9,
+        "entryPrice": "$790K",
+        "signals": [
+          { "label": "Walk", "value": 91 },
+          { "label": "Green", "value": 95 },
+          { "label": "Culture", "value": 86 }
+        ],
+        "day": [
+          { "time": "08:30", "detail": "A shaded walk through the squares" },
+          { "time": "15:10", "detail": "Bookshops and iced tea on Bull" },
+          { "time": "19:40", "detail": "Dinner behind a garden wall" }
+        ],
+        "imageUrl": "https://images.pexels.com/photos/32643075/pexels-photo-32643075.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Tree-covered intersection in Savannah's historic district",
+        "credit": "Photo by Cole Kitchen / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/savannah-intersection-of-bull-and-st-julian-streets-32643075/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "cannonborough",
+        "city": "Charleston",
+        "state": "South Carolina",
+        "neighborhood": "Cannonborough",
+        "character": "Porch life, independent kitchens, and sea air nearby.",
+        "homes": 14,
+        "entryPrice": "$925K",
+        "signals": [
+          { "label": "Walk", "value": 88 },
+          { "label": "Green", "value": 82 },
+          { "label": "Culture", "value": 84 }
+        ],
+        "day": [
+          { "time": "08:00", "detail": "Bakery windows open on Cannon" },
+          { "time": "13:45", "detail": "A porch pause after the market" },
+          { "time": "18:50", "detail": "Bikes toward the waterfront" }
+        ],
+        "imageUrl": "https://images.pexels.com/photos/32643077/pexels-photo-32643077.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Charming blue Charleston home on a sunny street corner",
+        "credit": "Photo by Cole Kitchen / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/charming-blue-house-on-sunny-street-corner-32643077/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ]
+  },
+  "journeys": {
+    "eyebrow": "Your side of the move / 05",
+    "heading": "A clear way through a complicated move.",
+    "description": "Every search, sale, and relocation begins differently. Choose where you are now and see the small, practical steps we use to get you somewhere better.",
+    "items": [
+      {
+        "id": "buy",
+        "label": "I want to buy",
+        "title": "Find the right home without losing the plot.",
+        "description": "We turn scattered listings, changing priorities, and market noise into one clear brief you can actually make decisions from.",
+        "promise": "No pressure. No mystery shortlist.",
+        "advisor": "Buyer strategist + local specialist",
+        "responseTime": "First brief in 48 hours",
+        "imageUrl": "https://images.pexels.com/photos/8962800/pexels-photo-8962800.jpeg?auto=compress&cs=tinysrgb&w=2000",
+        "imageAlt": "A couple and property advisor reviewing house plans together",
+        "credit": "Photo by Ivan S / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/a-couple-and-an-architect-looking-at-a-house-plan-8962800/",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "steps": [
+          { "title": "Build the living brief", "detail": "We translate the life you want into location, space, pace, and budget priorities—with tradeoffs made visible from day one.", "deliverable": "Your decision map" },
+          { "title": "See fewer, better homes", "detail": "Every recommendation is reviewed by a person and tied back to your brief, including the reason it may not be right.", "deliverable": "A human-curated shortlist" },
+          { "title": "Offer with context", "detail": "Comparable sales, property history, inspection priorities, and negotiation scenarios arrive in one plain-language view.", "deliverable": "The offer field guide" }
+        ]
+      },
+      {
+        "id": "sell",
+        "label": "I want to sell",
+        "title": "Position the home, not just the price.",
+        "description": "We find the story buyers will remember, then build the launch, presentation, and negotiation strategy around it.",
+        "promise": "One considered launch. Every detail accountable.",
+        "advisor": "Listing strategist + creative producer",
+        "responseTime": "Valuation view in 72 hours",
+        "imageUrl": "https://images.pexels.com/photos/7641904/pexels-photo-7641904.jpeg?auto=compress&cs=tinysrgb&w=2000",
+        "imageAlt": "Close-up of hands exchanging the keys to a home",
+        "credit": "Photo by Alena Darmel / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/handing-the-keys-of-a-new-house-7641904/",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "steps": [
+          { "title": "Read the property honestly", "detail": "We assess condition, audience, timing, and competing homes before recommending a price or presentation plan.", "deliverable": "The positioning memo" },
+          { "title": "Create a memorable launch", "detail": "Photography, narrative, staging direction, and channel strategy work as one—not a collection of disconnected tasks.", "deliverable": "The launch system" },
+          { "title": "Compare the whole offer", "detail": "Price matters, but so do contingencies, certainty, timing, and the life you need to coordinate after closing.", "deliverable": "Offer comparison view" }
+        ]
+      },
+      {
+        "id": "relocate",
+        "label": "I am relocating",
+        "title": "Learn a new city before choosing an address.",
+        "description": "We begin with routines, commutes, communities, and the version of daily life you want to keep—not an arbitrary list of ZIP codes.",
+        "promise": "Local context before long-distance commitment.",
+        "advisor": "Relocation lead + neighborhood correspondent",
+        "responseTime": "City orientation in 48 hours",
+        "imageUrl": "https://images.pexels.com/photos/36729704/pexels-photo-36729704.jpeg?auto=compress&cs=tinysrgb&w=2000",
+        "imageAlt": "Couple settling into a new home surrounded by moving boxes",
+        "credit": "Photo by Vitaly Gariev / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/happy-couple-holding-keys-in-new-home-36729704/",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "steps": [
+          { "title": "Map the life coming with you", "detail": "We identify the routines, people, access, and atmosphere that need to survive the move—then map them to real places.", "deliverable": "Your city-fit brief" },
+          { "title": "Walk the neighborhoods", "detail": "Live or remote tours focus on the streets between listings: groceries, parks, schools, transit, noise, and evening character.", "deliverable": "A narrated place tour" },
+          { "title": "Land with fewer unknowns", "detail": "We coordinate search timing, remote diligence, temporary options, and the practical details surrounding the handover.", "deliverable": "The landing plan" }
+        ]
+      }
+    ]
+  },
+  "affordability": {
+    "eyebrow": "The numbers room / 06",
+    "heading": "See the month, not just the asking price.",
+    "description": "Shape a quick cost portrait using a home price and down payment. We include the recurring pieces that disappear from most listing cards, so the number feels closer to real life.",
+    "minimumPrice": 400000,
+    "maximumPrice": 3000000,
+    "defaultPrice": 1250000,
+    "priceStep": 25000,
+    "minimumDownPayment": 10,
+    "maximumDownPayment": 50,
+    "defaultDownPayment": 25,
+    "interestRate": 6.4,
+    "termYears": 30,
+    "propertyTaxRate": 1.1,
+    "insuranceRate": 0.35,
+    "monthlyHoa": 220,
+    "disclaimer": "Illustrative estimate only. Taxes, insurance, HOA, rates, mortgage insurance, closing costs, and lender terms vary by property and borrower. This is not a loan offer or financial advice."
+  },
+  "stories": {
+    "eyebrow": "After the keys / 07",
+    "heading": "The move, in their own words.",
+    "description": "A home search rarely follows the first plan. These fictional field notes show how listening closely, changing direction, and making one good decision at a time can reshape the outcome.",
+    "items": [
+      {
+        "id": "wrights",
+        "names": "Ruth + Daniel",
+        "journey": "Downsizing without shrinking life",
+        "quote": "They understood that we were not looking for less. We were looking for an easier version of everything we already loved.",
+        "from": "Madison, Wisconsin",
+        "to": "Savannah, Georgia",
+        "result": "Garden-level townhome near two walkable squares",
+        "duration": "11 weeks",
+        "notes": [
+          { "label": "The brief", "detail": "A smaller home, room for long visits, no isolated retirement community, and daily life possible on foot." },
+          { "label": "The turn", "detail": "A detached house felt familiar but repeated the upkeep they wanted to leave behind. The search shifted to historic townhomes." },
+          { "label": "The result", "detail": "One quiet courtyard, a guest suite that closes off, and coffee, groceries, and friends within twelve minutes." }
+        ],
+        "imageUrl": "https://images.pexels.com/photos/7729132/pexels-photo-7729132.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Senior couple sitting together with coffee on their front steps",
+        "credit": "Photo by Greta Hoffman / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/photo-of-an-elderly-couple-sitting-together-on-concrete-steps-7729132/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "maya-chen",
+        "names": "Maya Chen",
+        "journey": "A first home that kept the city close",
+        "quote": "I never felt rushed into calling something a good investment when it did not feel like a good life. That changed the whole search.",
+        "from": "Renting in Queens",
+        "to": "Brooklyn, New York",
+        "result": "One-bedroom loft beside a neighborhood park",
+        "duration": "8 weeks",
+        "notes": [
+          { "label": "The brief", "detail": "Natural light, a real dining table, a commute under forty minutes, and enough monthly flexibility to keep traveling." },
+          { "label": "The turn", "detail": "New construction looked easy but carried fees that crowded out everything else. Older, well-run buildings became the focus." },
+          { "label": "The result", "detail": "A corner apartment with two exposures, stable carrying costs, and a park bench that became part of the morning routine." }
+        ],
+        "imageUrl": "https://images.pexels.com/photos/36123563/pexels-photo-36123563.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Woman sitting beside a large window in a modern city apartment",
+        "credit": "Photo by Letícia Alvares / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/woman-sitting-by-window-in-modern-apartment-36123563/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "alvarez-family",
+        "names": "The Alvarez family",
+        "journey": "More room without losing the neighborhood",
+        "quote": "The answer was not farther away. It was three streets over, in a kind of house we had stopped noticing.",
+        "from": "Austin, Texas",
+        "to": "Austin, Texas",
+        "result": "Renovated courtyard home near the children's school",
+        "duration": "14 weeks",
+        "notes": [
+          { "label": "The brief", "detail": "A fourth bedroom, outdoor space, the same schools, and no commute that would erase weekday dinners." },
+          { "label": "The turn", "detail": "Bigger suburban homes solved the room count but changed every routine. A compact courtyard plan used its square footage better." },
+          { "label": "The result", "detail": "A flexible studio, a shaded shared courtyard, and the same eight-minute bicycle ride to school." }
+        ],
+        "imageUrl": "https://images.pexels.com/photos/7642100/pexels-photo-7642100.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Family enjoying time together inside their bright new home",
+        "credit": "Photo by Alena Darmel / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/a-family-in-their-new-house-7642100/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ]
+  },
+  "journal": {
+    "eyebrow": "Field notes / 08",
+    "heading": "Read a home more clearly.",
+    "description": "Practical observations on design, place, cost, and the decisions that shape daily life long after closing day.",
+    "issue": "Field edition 01 · The long view",
+    "articles": [
+      {
+        "id": "homes-that-age-well",
+        "category": "Design intelligence",
+        "title": "What makes a home age well? Start with the parts that never photograph perfectly.",
+        "excerpt": "A field guide to adaptable floor plans, honest materials, useful shade, and the quiet details that make a house easier to live in ten years from now.",
+        "readTime": "8 min read",
+        "date": "August 18, 2026",
+        "imageUrl": "https://images.pexels.com/photos/20050649/pexels-photo-20050649.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Modern residential building shaped by strong sunlight and geometric shadows",
+        "credit": "Photo by Kelsey A / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/residential-building-in-sunlight-and-shadow-20050649/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "reading-natural-light",
+        "category": "Viewing notes",
+        "title": "How to read natural light during a twenty-minute viewing.",
+        "excerpt": "Windows tell only part of the story. Orientation, overhangs, neighboring walls, and reflective surfaces reveal what each room will feel like across a day.",
+        "readTime": "5 min read",
+        "date": "August 11, 2026",
+        "imageUrl": "https://images.pexels.com/photos/36687988/pexels-photo-36687988.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Textured architectural wall crossed by linear sunlight and shadow",
+        "credit": "Photo by Jan van der Wolf / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-architectural-detail-with-shadows-36687988/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "inspection-questions",
+        "category": "Buyer field guide",
+        "title": "Seven questions to ask before the inspection report arrives.",
+        "excerpt": "The most useful diligence begins before a defect list. Learn how drainage, additions, maintenance patterns, and permits shape the questions worth asking.",
+        "readTime": "7 min read",
+        "date": "August 4, 2026",
+        "imageUrl": "https://images.pexels.com/photos/7937740/pexels-photo-7937740.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Architect leaving a modern building while carrying property plans",
+        "credit": "Photo by Pavel Danilyuk / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/man-walking-out-of-house-with-plans-on-paper-7937740/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "neighborhood-five-block-test",
+        "category": "Place intelligence",
+        "title": "The five-block test: a better way to walk a possible neighborhood.",
+        "excerpt": "Leave the staged route behind. A short loop at the right times can reveal noise, shade, errands, social life, and whether the street changes after dark.",
+        "readTime": "6 min read",
+        "date": "July 28, 2026",
+        "imageUrl": "https://images.pexels.com/photos/36194048/pexels-photo-36194048.jpeg?auto=compress&cs=tinysrgb&w=1800",
+        "imageAlt": "Monochrome residential street with repeating rooflines and strong shadows",
+        "credit": "Photo by Peter Dyllong / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/black-and-white-residential-architecture-with-shadows-36194048/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ]
+  },
+  "advisors": {
+    "eyebrow": "Local correspondence / 09",
+    "heading": "One thoughtful desk. Many local points of view.",
+    "description": "Our fictional advisor network pairs a consistent process with people who know how their region changes block by block, season by season, and decision by decision.",
+    "networkSize": 18,
+    "regions": 6,
+    "items": [
+      {
+        "id": "maya-serrano",
+        "name": "Maya Serrano",
+        "role": "Western regional lead",
+        "region": "The West",
+        "base": "Los Angeles, California",
+        "coverage": ["Los Angeles", "Palm Springs", "San Diego", "Santa Barbara"],
+        "specialties": ["Design-led homes", "Cross-city moves", "First-time buyers"],
+        "approach": "I begin with the part of your week you refuse to compromise. It usually tells us more than a neighborhood wish list ever could.",
+        "availability": "Accepting two new searches",
+        "responseTime": "Replies within one business day",
+        "imageUrl": "https://images.pexels.com/photos/32022107/pexels-photo-32022107.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "imageAlt": "Warm outdoor portrait of a confident woman",
+        "credit": "Photo by Mayra Lopes / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/portrait-of-a-woman-outdoors-with-natural-background-32022107/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "daniel-kim",
+        "name": "Daniel Kim",
+        "role": "Northeast city specialist",
+        "region": "The Northeast",
+        "base": "Brooklyn, New York",
+        "coverage": ["New York City", "Hudson Valley", "Boston", "Portland, Maine"],
+        "specialties": ["Urban apartments", "Historic homes", "Co-op diligence"],
+        "approach": "A building and a neighborhood are part of the purchase. I help clients read both with the same care they give the apartment itself.",
+        "availability": "Opening next week",
+        "responseTime": "Replies within one business day",
+        "imageUrl": "https://images.pexels.com/photos/31972659/pexels-photo-31972659.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "imageAlt": "Professional portrait of a man in a dark suit outdoors",
+        "credit": "Photo by Green odette / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/young-professional-in-formal-attire-outdoors-31972659/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "amara-brooks",
+        "name": "Amara Brooks",
+        "role": "Southern places correspondent",
+        "region": "The South",
+        "base": "Atlanta, Georgia",
+        "coverage": ["Atlanta", "Savannah", "Charleston", "Austin"],
+        "specialties": ["Relocation", "Family transitions", "Neighborhood strategy"],
+        "approach": "The best relocation plan makes a new city feel legible before it asks you to make a permanent decision.",
+        "availability": "Accepting one relocation",
+        "responseTime": "Replies within one business day",
+        "imageUrl": "https://images.pexels.com/photos/35327650/pexels-photo-35327650.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "imageAlt": "Confident woman photographed against a green outdoor background",
+        "credit": "Photo by Jaye Iyanu / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/elegant-outdoor-portrait-of-confident-woman-35327650/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "luca-bennett",
+        "name": "Luca Bennett",
+        "role": "Mountain and Northwest lead",
+        "region": "Mountain + Northwest",
+        "base": "Portland, Oregon",
+        "coverage": ["Portland", "Bend", "Boise", "Denver"],
+        "specialties": ["Land and cabins", "Climate-aware homes", "Remote diligence"],
+        "approach": "Landscape is not the backdrop. Access, weather, water, maintenance, and distance all belong in the living brief from the beginning.",
+        "availability": "Accepting two new searches",
+        "responseTime": "Replies within one business day",
+        "imageUrl": "https://images.pexels.com/photos/12871449/pexels-photo-12871449.jpeg?auto=compress&cs=tinysrgb&w=1600",
+        "imageAlt": "Smiling man photographed outdoors in an urban setting",
+        "credit": "Photo by Skildring by Andreas Ellegaard / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/portrait-of-a-smiling-man-12871449/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ]
+  },
+  "closing": {
+    "eyebrow": "Begin here / 10",
+    "heading": "Tell us about the life. We’ll help find the address.",
+    "description": "Not a sales funnel. A short note about where you are now, what you want to protect, and what you hope a move might change.",
+    "intents": [
+      { "id": "buy", "label": "I’m looking to buy" },
+      { "id": "rent", "label": "I’m looking to rent" },
+      { "id": "sell", "label": "I’m considering selling" },
+      { "id": "relocate", "label": "I’m planning a relocation" }
+    ],
+    "promptLabel": "Describe a good ordinary day in your next place.",
+    "promptPlaceholder": "Morning light in the kitchen, a walkable school route, enough quiet to work, friends close enough for an unplanned dinner…",
+    "responseNote": "A real person would read this first. In a connected version, an advisor would reply within one business day.",
+    "newsletterHeading": "The monthly field note",
+    "newsletterDescription": "One useful way to see home differently.",
+    "contact": {
+      "email": "hello@otheracre.com",
+      "phone": "+1 212 555 0148",
+      "phoneHref": "tel:+12125550148",
+      "officeHours": "Monday–Friday · 9:00–18:00 ET"
+    },
+    "linkGroups": [
+      {
+        "label": "Explore",
+        "links": [
+          { "label": "Residences", "href": "/listings" },
+          { "label": "Collections", "href": "/collections" },
+          { "label": "Places", "href": "/places" },
+          { "label": "Journal", "href": "/journal" }
+        ]
+      },
+      {
+        "label": "Work with us",
+        "links": [
+          { "label": "Buy a home", "href": "/services/buy" },
+          { "label": "Rent a home", "href": "/services/rent" },
+          { "label": "Sell a home", "href": "/services/sell" },
+          { "label": "Relocate", "href": "/services/relocate" }
+        ]
+      },
+      {
+        "label": "Other Acre",
+        "links": [
+          { "label": "Our approach", "href": "/about" },
+          { "label": "Advisors", "href": "/advisors" },
+          { "label": "Careers", "href": "/careers" },
+          { "label": "Contact", "href": "/contact" }
+        ]
+      }
+    ],
+    "social": [
+        { "label": "Instagram", "href": "https://www.instagram.com/" },
+        { "label": "Pinterest", "href": "https://www.pinterest.com/" },
+        { "label": "LinkedIn", "href": "https://www.linkedin.com/" }
+    ],
+    "legal": [
+      { "label": "Privacy", "href": "/privacy" },
+      { "label": "Terms", "href": "/terms" },
+      { "label": "Accessibility", "href": "/accessibility" },
+      { "label": "Fair housing", "href": "/fair-housing" }
+    ],
+    "copyright": "© 2026 Other Acre. A fictional real estate concept."
+  }
+}

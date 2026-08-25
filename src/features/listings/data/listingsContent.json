@@ -1,0 +1,350 @@
+{
+  "hero": {
+    "eyebrow": "The living index / Residences",
+    "heading": "Find the address that changes the day.",
+    "description": "A considered collection of homes across America, indexed by the life around them—not only beds, baths, and square feet.",
+    "totalHomes": 142,
+    "totalPlaces": 18,
+    "updatedLabel": "New perspectives every Thursday",
+    "locationPlaceholder": "City, neighborhood, or address",
+    "intents": [
+      { "id": "buy", "label": "Buy" },
+      { "id": "rent", "label": "Rent" }
+    ],
+    "feelings": ["Walkable days", "Near the water", "Room to gather", "Quiet by design"],
+    "budgets": ["Any budget", "Under $750K", "$750K–$1.5M", "$1.5M–$3M", "$3M+"] ,
+    "featured": {
+      "id": "arroyo-frame",
+      "kicker": "A current point of view / 001",
+      "title": "The Arroyo Frame",
+      "location": "Palm Springs, California",
+      "price": "$2,640,000",
+      "detail": "Desert light · 3 beds · 2,860 sq ft",
+      "imageUrl": "https://images.pexels.com/photos/8065818/pexels-photo-8065818.jpeg?auto=compress&cs=tinysrgb&w=2400",
+      "imageAlt": "Modern white villa set against an arid Palm Springs hillside",
+      "credit": "Photo by Katterinaaa / Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/modern-white-villa-by-arid-hill-8065818/",
+      "licenseUrl": "https://www.pexels.com/license/"
+    }
+  },
+  "results": {
+    "eyebrow": "The current edit / 01",
+    "heading": "Six homes. Six different ways to live well.",
+    "description": "Our opening edit moves from desert courtyards to coastal porches and forest edges. Every home earns its place through a distinct relationship to daily life.",
+    "visibleLabel": "Showing 6 of 142 curated homes",
+    "collections": [
+      { "id": "all", "label": "All residences", "count": 142 },
+      { "id": "new", "label": "New this week", "count": 12 },
+      { "id": "architecture", "label": "Architecture", "count": 38 },
+      { "id": "coastal", "label": "Near the water", "count": 24 }
+    ],
+    "sortOptions": [
+      { "id": "editorial", "label": "Our editorial order" },
+      { "id": "price-low", "label": "Price · low to high" },
+      { "id": "price-high", "label": "Price · high to low" },
+      { "id": "name", "label": "Residence name" }
+    ],
+    "items": [
+      {
+        "id": "saltline-house",
+        "title": "Saltline House",
+        "city": "Seaside",
+        "state": "Florida",
+        "neighborhood": "Gulf Quarter",
+        "price": "$1,890,000",
+        "priceValue": 1890000,
+        "beds": 4,
+        "baths": 3,
+        "squareFeet": "2,410",
+        "status": "Coastal edit",
+        "collection": ["coastal", "new"],
+        "pointOfView": "A porch-first house where the Gulf sets the pace of the day.",
+        "coordinates": "30.3210° N / 86.1416° W",
+        "mapPosition": { "x": 75, "y": 67 },
+        "imageUrl": "https://images.pexels.com/photos/31475687/pexels-photo-31475687.jpeg?auto=compress&cs=tinysrgb&w=2000",
+        "imageAlt": "White coastal home with bicycles and a palm tree",
+        "credit": "Photo by Reese McKenna / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-coastal-house-with-bicycles-and-palm-tree-31475687/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "cypress-corner",
+        "title": "Cypress Corner",
+        "city": "Los Angeles",
+        "state": "California",
+        "neighborhood": "Los Feliz",
+        "price": "$3,175,000",
+        "priceValue": 3175000,
+        "beds": 4,
+        "baths": 4,
+        "squareFeet": "3,090",
+        "status": "Just listed",
+        "collection": ["new", "architecture"],
+        "pointOfView": "Warm modernism with a garden that turns every room outward.",
+        "coordinates": "34.1184° N / 118.3004° W",
+        "mapPosition": { "x": 14, "y": 54 },
+        "imageUrl": "https://images.pexels.com/photos/34242094/pexels-photo-34242094.jpeg?auto=compress&cs=tinysrgb&w=2000",
+        "imageAlt": "Modern Los Angeles home in warm evening light",
+        "credit": "Photo by Mikhail Tiukanov / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-suburban-house-at-sunset-34242094/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "fern-house",
+        "title": "Fern House",
+        "city": "Bend",
+        "state": "Oregon",
+        "neighborhood": "Tumalo Woods",
+        "price": "$1,425,000",
+        "priceValue": 1425000,
+        "beds": 3,
+        "baths": 2,
+        "squareFeet": "2,180",
+        "status": "Quiet find",
+        "collection": ["architecture"],
+        "pointOfView": "A timber retreat that makes the forest part of the floor plan.",
+        "coordinates": "44.0582° N / 121.3153° W",
+        "mapPosition": { "x": 17, "y": 28 },
+        "imageUrl": "https://images.pexels.com/photos/28546155/pexels-photo-28546155.jpeg?auto=compress&cs=tinysrgb&w=2000",
+        "imageAlt": "Contemporary wooden cabin surrounded by lush trees",
+        "credit": "Photo by Ninety Seven Years / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-cabin-architecture-in-natural-setting-28546155/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "lantern-house",
+        "title": "The Lantern House",
+        "city": "Austin",
+        "state": "Texas",
+        "neighborhood": "Bouldin Creek",
+        "price": "$2,850,000",
+        "priceValue": 2850000,
+        "beds": 4,
+        "baths": 4,
+        "squareFeet": "3,340",
+        "status": "Evening study",
+        "collection": ["architecture"],
+        "pointOfView": "Brick, shade, and rooms composed for long Texas evenings.",
+        "coordinates": "30.2672° N / 97.7431° W",
+        "mapPosition": { "x": 46, "y": 68 },
+        "imageUrl": "https://images.pexels.com/photos/4626268/pexels-photo-4626268.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Contemporary brick home glowing against an evening sky",
+        "credit": "Photo by Littlehampton Bricks / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-house-facade-with-glowing-lights-at-dusk-4626268/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "mesa-courtyard",
+        "title": "Mesa Courtyard",
+        "city": "Scottsdale",
+        "state": "Arizona",
+        "neighborhood": "Paradise Valley",
+        "price": "$3,200,000",
+        "priceValue": 3200000,
+        "beds": 4,
+        "baths": 5,
+        "squareFeet": "4,120",
+        "status": "Desert perspective",
+        "collection": ["new", "architecture"],
+        "pointOfView": "A sheltered courtyard gives desert life a cooler center.",
+        "coordinates": "33.4942° N / 111.9261° W",
+        "mapPosition": { "x": 24, "y": 59 },
+        "imageUrl": "https://images.pexels.com/photos/8134821/pexels-photo-8134821.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Contemporary home with landscaped garden and a broad approach",
+        "credit": "Photo by Max Vakhtbovych / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-house-exterior-design-8134821/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      },
+      {
+        "id": "northline-house",
+        "title": "The Northline House",
+        "city": "Chicago",
+        "state": "Illinois",
+        "neighborhood": "North Shore",
+        "price": "$1,450,000",
+        "priceValue": 1450000,
+        "beds": 4,
+        "baths": 3,
+        "squareFeet": "2,760",
+        "status": "City edge",
+        "collection": ["new"],
+        "pointOfView": "City access with enough sky, garden, and quiet to exhale.",
+        "coordinates": "41.8781° N / 87.6298° W",
+        "mapPosition": { "x": 64, "y": 34 },
+        "imageUrl": "https://images.pexels.com/photos/4933643/pexels-photo-4933643.jpeg?auto=compress&cs=tinysrgb&w=2200",
+        "imageAlt": "Modern landscaped home illuminated beneath a twilight sky",
+        "credit": "Photo by Deepak DK / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/white-and-brown-concrete-house-4933643/",
+        "licenseUrl": "https://www.pexels.com/license/"
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Comparison studio / 02",
+    "heading": "Compare the life, not only the listing.",
+    "description": "Three very different homes, viewed through the qualities that shape an ordinary week and the numbers that shape a confident decision.",
+    "disclaimer": "Illustrative estimates only. Taxes, financing, insurance, and fees vary by property and buyer profile.",
+    "items": [
+      {
+        "id": "saltline-house",
+        "title": "Saltline House",
+        "location": "Seaside, Florida",
+        "price": "$1,890,000",
+        "note": "The front porch, outdoor shower, and short walk to the Gulf make the boundaries between home and vacation pleasantly unclear.",
+        "bestFor": "Slow mornings + easy gathering",
+        "imageUrl": "https://images.pexels.com/photos/31475687/pexels-photo-31475687.jpeg?auto=compress&cs=tinysrgb&w=2000",
+        "imageAlt": "White coastal home with bicycles and a palm tree",
+        "credit": "Photo by Reese McKenna / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-coastal-house-with-bicycles-and-palm-tree-31475687/",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "lifeSignals": [
+          { "label": "Natural light", "value": 92 },
+          { "label": "Walkable rhythm", "value": 86 },
+          { "label": "Room to gather", "value": 94 },
+          { "label": "Everyday quiet", "value": 72 },
+          { "label": "Outdoor life", "value": 98 }
+        ],
+        "numbers": {
+          "estimatedMonthly": "$10,940",
+          "propertyTax": "$18,900 / yr",
+          "hoa": "$180 / mo",
+          "downPayment": "$378,000"
+        }
+      },
+      {
+        "id": "cypress-corner",
+        "title": "Cypress Corner",
+        "location": "Los Angeles, California",
+        "price": "$3,175,000",
+        "note": "An indoor-outdoor plan makes the garden part of every room while Los Feliz keeps culture, dining, and daily errands close.",
+        "bestFor": "Creative city life + garden dinners",
+        "imageUrl": "https://images.pexels.com/photos/34242094/pexels-photo-34242094.jpeg?auto=compress&cs=tinysrgb&w=2000",
+        "imageAlt": "Modern Los Angeles home in warm evening light",
+        "credit": "Photo by Mikhail Tiukanov / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-suburban-house-at-sunset-34242094/",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "lifeSignals": [
+          { "label": "Natural light", "value": 96 },
+          { "label": "Walkable rhythm", "value": 91 },
+          { "label": "Room to gather", "value": 89 },
+          { "label": "Everyday quiet", "value": 68 },
+          { "label": "Outdoor life", "value": 88 }
+        ],
+        "numbers": {
+          "estimatedMonthly": "$18,760",
+          "propertyTax": "$38,100 / yr",
+          "hoa": "None",
+          "downPayment": "$635,000"
+        }
+      },
+      {
+        "id": "fern-house",
+        "title": "Fern House",
+        "location": "Bend, Oregon",
+        "price": "$1,425,000",
+        "note": "Deep eaves, warm timber, and forest on every side create a restorative home with trails beginning almost at the door.",
+        "bestFor": "Deep focus + weekends outside",
+        "imageUrl": "https://images.pexels.com/photos/28546155/pexels-photo-28546155.jpeg?auto=compress&cs=tinysrgb&w=2000",
+        "imageAlt": "Contemporary wooden cabin surrounded by lush trees",
+        "credit": "Photo by Ninety Seven Years / Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/modern-cabin-architecture-in-natural-setting-28546155/",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "lifeSignals": [
+          { "label": "Natural light", "value": 78 },
+          { "label": "Walkable rhythm", "value": 48 },
+          { "label": "Room to gather", "value": 82 },
+          { "label": "Everyday quiet", "value": 99 },
+          { "label": "Outdoor life", "value": 96 }
+        ],
+        "numbers": {
+          "estimatedMonthly": "$8,310",
+          "propertyTax": "$12,825 / yr",
+          "hoa": "$95 / mo",
+          "downPayment": "$285,000"
+        }
+      }
+    ]
+  },
+  "searchSignal": {
+    "eyebrow": "Field signal / 03",
+    "heading": "Let the right home find its way to you.",
+    "description": "Save a living brief, not a wall of filters. We’ll remember the place, range, and qualities that matter—and surface only the homes worth your attention.",
+    "places": ["Anywhere in the United States", "Los Angeles, California", "Austin, Texas", "Brooklyn, New York", "Portland, Oregon", "Charleston, South Carolina"],
+    "priceRanges": ["Any considered range", "Under $750K", "$750K–$1.5M", "$1.5M–$3M", "$3M+"],
+    "priorities": ["Morning light", "Walkable errands", "Room to gather", "Everyday quiet", "Outdoor life", "Architectural character"],
+    "cadences": [
+      { "id": "instant", "label": "As it appears", "detail": "A note when a close match enters the edit." },
+      { "id": "weekly", "label": "Weekly field note", "detail": "One considered digest every Thursday." },
+      { "id": "advisor", "label": "Advisor-curated", "detail": "A person reviews the fit before anything reaches you." }
+    ],
+    "privacyNote": "No bulk alerts and no sold data. This UI is ready to connect to saved-search and notification services.",
+    "advisorNote": "A strong match should feel precise enough to explain in one sentence."
+  },
+  "closing": {
+    "eyebrow": "The search desk / 04",
+    "heading": "Search widely. Decide carefully.",
+    "description": "When the filters stop being useful, start a conversation. Tell us what is changing and an Other Acre advisor can help turn uncertainty into a clearer search.",
+    "timings": [
+      { "id": "soon", "label": "Ready within 3 months" },
+      { "id": "year", "label": "Planning this year" },
+      { "id": "exploring", "label": "Still exploring" }
+    ],
+    "prompt": "What would make this move worthwhile?",
+    "placeholder": "A shorter school run, more landscape, a neighborhood with real evening life, room for visiting family…",
+    "responseNote": "This concept form is prepared for a CRM or inquiry endpoint. A connected version would receive a personal reply within one business day.",
+    "deskDetails": [
+      { "value": "18", "label": "Regional advisors" },
+      { "value": "1 day", "label": "Typical response" },
+      { "value": "Human", "label": "First review" }
+    ],
+    "newsletterHeading": "The monthly field note",
+    "newsletterDescription": "One useful way to see home differently.",
+    "contact": {
+      "email": "hello@otheracre.com",
+      "phone": "+1 212 555 0148",
+      "phoneHref": "tel:+12125550148",
+      "officeHours": "Monday–Friday · 9:00–18:00 ET"
+    },
+    "linkGroups": [
+      {
+        "label": "Explore",
+        "links": [
+          { "label": "Residences", "href": "/listings" },
+          { "label": "Collections", "href": "/collections" },
+          { "label": "Places", "href": "/places" },
+          { "label": "Journal", "href": "/journal" }
+        ]
+      },
+      {
+        "label": "Work with us",
+        "links": [
+          { "label": "Buy a home", "href": "/services/buy" },
+          { "label": "Rent a home", "href": "/services/rent" },
+          { "label": "Sell a home", "href": "/services/sell" },
+          { "label": "Relocate", "href": "/services/relocate" }
+        ]
+      },
+      {
+        "label": "Other Acre",
+        "links": [
+          { "label": "Our approach", "href": "/about" },
+          { "label": "Advisors", "href": "/advisors" },
+          { "label": "Careers", "href": "/careers" },
+          { "label": "Contact", "href": "/contact" }
+        ]
+      }
+    ],
+    "social": [
+        { "label": "Instagram", "href": "https://www.instagram.com/" },
+        { "label": "Pinterest", "href": "https://www.pinterest.com/" },
+        { "label": "LinkedIn", "href": "https://www.linkedin.com/" }
+    ],
+    "legal": [
+      { "label": "Privacy", "href": "/privacy" },
+      { "label": "Terms", "href": "/terms" },
+      { "label": "Accessibility", "href": "/accessibility" },
+      { "label": "Fair housing", "href": "/fair-housing" }
+    ],
+    "copyright": "© 2026 Other Acre. A fictional real estate concept."
+  }
+}
